@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7f1">
+  <meta name="description" content="Francesco Salerno, PhD student in Mathematical and Physical Sciences for Advanced Materials and Technologies at Scuola Superiore Meridionale. Research in shape optimization, convex geometry, spectral analysis and quantitative inequalities.">
+  <noscript><style>.experiment, .side-note { display: none; }</style></noscript>
+  <title>Francesco Salerno | Mathematics</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/site.js" defer></script>
+  <script src="./assets/geometry.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#top" aria-label="Francesco Salerno, home">
+        <span class="brand-symbol"><img src="./assets/mark.svg" width="39" height="39" alt=""><img class="avatar" src="./assets/avatar.webp" width="39" height="39" alt=""></span>
+        <span>F. Salerno</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden><span class="hamburger" aria-hidden="true"></span>Menu</button>
+      <nav id="main-nav" class="navigation" aria-label="Main navigation">
+        <a href="#research">Research</a><a href="#papers">Papers</a><a href="#talks">Talks</a><a href="#background">Background</a>
+        <a class="contact-link" href="mailto:f.salerno@ssmeridionale.it"><span class="envelope" aria-hidden="true"></span>Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="name">
+      <p class="eyebrow ruled hero-school">Scuola Superiore Meridionale <span>· Naples</span></p>
+      <h1 id="name">Francesco<br><em>Salerno</em></h1>
+      <img class="portrait" src="./assets/portrait.webp" srcset="./assets/portrait-small.webp 420w, ./assets/portrait.webp 780w" sizes="(max-width: 720px) 28vw, (max-width: 1000px) 30vw, 320px" alt="Portrait of Francesco Salerno" width="780" height="1040" fetchpriority="high">
+      <div class="hero-details">
+        <p class="affiliation">PhD student in <a href="#education-title">Mathematical and Physical Sciences for Advanced Materials and Technologies</a>.</p>
+        <p class="intro">I study how the shape of a domain influences the solutions of partial differential equations. My research lies at the interface between convex geometry, spectral analysis and shape optimization.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#papers"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M2 4.3c2.8-.9 5.4-.5 8 1.1 2.6-1.6 5.2-2 8-1.1v11.4c-2.8-.9-5.4-.5-8 1.1-2.6-1.6-5.2-2-8-1.1Z"/><path d="M10 5.4v11.4"/></svg>View papers</a>
+          <a class="quiet-link" href="#background">Academic background</a>
+        </div>
+        <nav class="profiles" aria-label="Research profiles">
+          <a rel="me" href="https://orcid.org/0009-0004-9943-1915">ORCID</a>
+          <a rel="me" href="https://www.scopus.com/authid/detail.uri?authorId=59560097900">Scopus</a>
+          <a rel="me" href="https://arxiv.org/search/math?query=Salerno%2C+F&amp;searchtype=author">arXiv</a>
+        </nav>
+      </div>
+    </section>
+
+    <section id="research" class="section research" aria-labelledby="research-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="research-title">Research interests</h2><span class="line"></span><span class="side-note">Interactive figures</span></div>
+        <p class="research-intro">I study symmetrization and comparison principles for elliptic equations, including nonlinear problems involving the <i>p</i>-Laplacian and the <i>k</i>-Hessian operator. I also study quantitative inequalities for eigenvalues and torsional rigidity. These estimates bound a domain’s distance from an optimal shape in terms of the gap between its functional value and the sharp bound.</p>
+        <div class="research-grid">
+          <article class="topic">
+            <h3>Shape optimization</h3>
+            <p>Symmetrization lets us compare a domain with a more symmetric one.</p>
+            <figure class="experiment" data-figure="steiner">
+              <canvas role="img" aria-label="Vertical chords of an oblique ellipse keep their lengths as their midpoints move onto the horizontal axis."></canvas>
+              <figcaption>
+                <span class="figure-name">Steiner symmetrization</span>
+                <span class="figure-equation" aria-label="The vertical chord at x keeps length two h of x.">[<i>m</i> − <i>h</i>, <i>m</i> + <i>h</i>] → [−<i>h</i>, <i>h</i>]</span>
+                <p class="figure-note">A chord initially centred at height <i>m</i> keeps its length 2<i>h</i>. At <i>t</i> = 1, every marked midpoint has height zero.</p>
+                <div class="range-controls" hidden><button class="play" type="button" aria-label="Play Steiner symmetrization"><span aria-hidden="true"></span></button><label><span class="sr-only">Symmetrization progress</span><input type="range" min="0" max="100" value="0"></label><output aria-live="off"></output></div>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="topic">
+            <h3>Spectral inequalities</h3>
+            <p>Among planar domains of a given area, the disk minimizes the first eigenvalue of the Dirichlet Laplacian. This is the Faber–Krahn inequality.</p>
+            <figure class="experiment" data-figure="schwarz">
+              <canvas role="img" aria-label="A planar domain deforms at constant area into the dashed disk centred at the origin."></canvas>
+              <figcaption>
+                <span class="figure-name">Schwarz symmetrization</span>
+                <span class="figure-equation" aria-label="Lambda one of Omega is greater than or equal to lambda one of Omega sharp.">λ₁(Ω) ≥ λ₁(Ω<sup>♯</sup>)</span>
+                <p class="figure-note">The dashed disk Ω<sup>♯</sup> is centred at the origin. The slider traces a path of constant area from Ω to Ω<sup>♯</sup>.</p>
+                <div class="range-controls" hidden><button class="play" type="button" aria-label="Play deformation to the Schwarz symmetral"><span aria-hidden="true"></span></button><label><span class="sr-only">Progress towards the equal-area disk</span><input type="range" min="0" max="100" value="0"></label><output aria-live="off"></output></div>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="topic">
+            <h3>Brunn–Minkowski–Firey theory</h3>
+            <p>The Minkowski sum of a triangle and a square can have seven sides. Each side is parallel to a side of the triangle or the square.</p>
+            <figure class="experiment" data-figure="minkowski">
+              <canvas role="img" aria-label="A triangle and a growing axis-aligned square form a Minkowski sum with three oblique sides and four horizontal or vertical sides."></canvas>
+              <figcaption>
+                <span class="figure-name">Minkowski addition</span>
+                <span class="figure-equation"><i>K</i> + <i>Q</i> = { <i>x</i> + <i>y</i> ∣ <i>x</i> ∈ <i>K</i>, <i>y</i> ∈ <i>Q</i> }</span>
+                <p class="figure-note">As the square grows, the horizontal and vertical sides get longer. The three sloping sides keep their length.</p>
+                <div class="range-controls" hidden><button class="play" type="button" aria-label="Play Minkowski addition"><span aria-hidden="true"></span></button><label><span class="sr-only">Scale of the square added to the triangle</span><input type="range" min="0" max="100" value="45"></label><output aria-live="off"></output></div>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="papers" class="section papers" aria-labelledby="papers-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="papers-title">Papers &amp; preprints</h2><span class="line"></span></div>
+        <div class="filters" aria-label="Filter papers" role="group" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All <span>7</span></button>
+          <button type="button" data-filter="published" aria-pressed="false">Published <span>4</span></button>
+          <button type="button" data-filter="preprint" aria-pressed="false">Preprints <span>3</span></button>
+        </div>
+        <span class="sr-only" aria-live="polite" id="paper-status"></span>
+        <div class="paper-list">
+          <article class="paper" data-kind="published">
+            <div class="paper-stamp"><span>2026</span><small>Published</small></div>
+            <div class="paper-text"><h3>Remarks on Brunn–Minkowski-type inequalities related to the Ornstein–Uhlenbeck operator</h3><p>Francisco Marín Sola, Francesco Salerno</p><p class="journal">Mathematika 73(1), e70144, January 2027 · Published online November 2026</p></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2603.19164">arXiv</a><a href="https://doi.org/10.1112/mtk.70144">Journal</a></div>
+          </article>
+          <article class="paper" data-kind="published">
+            <div class="paper-stamp"><span>2026</span><small>Published</small></div>
+            <div class="paper-text"><h3>Talenti comparison results for solutions to <i>p</i>-Laplace equation on multiply connected domains</h3><p>Luca Barbato, Francesco Salerno</p><p class="journal">Journal of Mathematical Analysis and Applications 564(1), 130847</p></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2504.06103">arXiv</a><a href="https://doi.org/10.1016/j.jmaa.2026.130847">Journal</a></div>
+          </article>
+          <article class="paper" data-kind="published">
+            <div class="paper-stamp"><span>2026</span><small>Published</small></div>
+            <div class="paper-text"><h3>Some shape functionals for the <i>k</i>-Hessian equation</h3><p>Alba Lia Masiello, Francesco Salerno</p><p class="journal">Milan Journal of Mathematics 94, 109–128</p></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2509.21313">arXiv</a><a href="https://doi.org/10.1007/s00032-026-00432-8">Journal</a></div>
+          </article>
+          <article class="paper" data-kind="published">
+            <div class="paper-stamp"><span>2025</span><small>Published</small></div>
+            <div class="paper-text"><h3>A quantitative result for the <i>k</i>-Hessian equation</h3><p>Alba Lia Masiello, Francesco Salerno</p><p class="journal">Nonlinear Analysis 255, 113776</p></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2407.20811">arXiv</a><a href="https://doi.org/10.1016/j.na.2025.113776">Journal</a></div>
+          </article>
+          <article class="paper" data-kind="preprint">
+            <div class="paper-stamp"><span>2026</span><small>Preprint</small></div>
+            <div class="paper-text"><h3>On some functionals for which the ball is a saddle shape</h3><p>Alba Lia Masiello, Gloria Paoli, Francesco Salerno</p><p class="journal">September 2026</p></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2609.17083">arXiv</a></div>
+          </article>
+          <article class="paper" data-kind="preprint">
+            <div class="paper-stamp"><span>2026</span><small>Preprint</small></div>
+            <div class="paper-text"><h3>Local stability for a class of Saint-Venant type inequalities</h3><p>Luca Barbato, Francesco Salerno</p><p class="journal">June 2026</p></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2606.27031">arXiv</a></div>
+          </article>
+          <article class="paper" data-kind="preprint">
+            <div class="paper-stamp"><span>2026</span><small>Preprint</small></div>
+            <div class="paper-text"><h3>Sharp lower bound for the Monge–Ampère torsion on convex sets</h3><p>Francesco Salerno</p><p class="journal">January 2026</p></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2601.12915">arXiv</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="talks" class="section talks" aria-labelledby="talks-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="talks-title">Talks &amp; seminars</h2><span class="line"></span></div>
+        <div class="events">
+          <article class="event"><div><time datetime="2026-11-10">10 Nov 2026</time><span class="invited">Invited talk</span></div><div><h3>On Saint-Venant Type Inequalities</h3><p>Analysis and PDEs Seminars · Durham University, UK</p></div></article>
+          <article class="event"><div><time datetime="2026-10-16">16 Oct 2026</time><span class="invited">Invited talk</span></div><div><h3>Symmetrization and stability for the <i>k</i>-Hessian equation</h3><p>Willmore Day · Durham University, UK</p></div></article>
+          <article class="event"><div><time datetime="2026-06-29">29 Jun 2026</time></div><div><h3>A quantitative result for the <i>k</i>-Hessian equation</h3><p>III Meeting UMI for Doctoral Students · Florence, Italy</p></div></article>
+          <article class="event"><div><time datetime="2025-12-18">18 Dec 2025</time></div><div><h3>Concavity properties of solutions of the Ornstein–Uhlenbeck operator and the Brunn–Minkowski inequality</h3><p>PhD²ay · University of Naples Federico II, Italy</p></div></article>
+          <article class="event"><div><time datetime="2025-11-25">25 Nov 2025</time><span class="invited">Invited talk</span></div><div><h3>Pólya and Makai Functionals: Classic and New Results</h3><p>Technical University of Munich, Germany</p></div></article>
+          <article class="event"><div><time datetime="2025-06-20">20 Jun 2025</time></div><div><h3>Talenti comparison results for solutions to <i>p</i>-Laplace equation on multiply connected domains</h3><p>Workshop on Variational Problems and PDEs · Naples, Italy</p></div></article>
+          <article class="event"><div><time datetime="2024-11-29">29 Nov 2024</time></div><div><h3>A quantitative result for the <i>k</i>-Hessian equation</h3><p>Junior Analysis Seminar Series · Department of Mathematics and Applications “Renato Caccioppoli”, University of Naples Federico II, Italy</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="background" class="section background" aria-labelledby="background-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="background-title">Academic background</h2><span class="line"></span></div>
+        <div class="background-grid">
+          <section class="background-column" aria-labelledby="visits-title">
+            <h3 id="visits-title">Research visits</h3>
+            <article class="record"><p class="date">1 Oct 2026 – 31 Mar 2027</p><h4>Durham University</h4><p>Visiting PhD student · Durham, United Kingdom</p><p class="detail">Hosted by Prof. Katie Gittins.</p></article>
+            <article class="record"><p class="date">1 Oct 2025 – 31 Mar 2026</p><h4>University of Murcia</h4><p>Visiting PhD student · Murcia, Spain</p><p class="detail">Hosted by Prof. María A. Hernández Cifre and Prof. Jesús Yepes Nicolás.</p></article>
+          </section>
+          <section class="background-column" aria-labelledby="education-title">
+            <h3 id="education-title">Education</h3>
+            <article class="record"><p class="date">2023 – present</p><h4>PhD in Mathematical and Physical Sciences for Advanced Materials and Technologies</h4><p><a href="https://www.ssmeridionale.it/mathematical-and-physical-sciences-for-advanced-materials-and-technologies-mphs-2/">Scuola Superiore Meridionale · MPHS programme</a></p></article>
+            <article class="record"><p class="date">2021 – 2023</p><h4>Master’s degree in Mathematics</h4><p>University of Naples Federico II</p><dl><dt>Grade</dt><dd>110/110 cum laude</dd><dt>Thesis</dt><dd><cite>Some existence and uniqueness theorems for nonlinear elliptic equations</cite></dd><dt>Supervisor</dt><dd>Prof. Carlo Nitsch</dd></dl></article>
+          </section>
+        </div>
+        <details class="schools"><summary>International summer schools</summary><div class="school-list">
+          <p><span class="date">6–10 Jul 2026</span><span>Modern Aspects of Sobolev Inequalities <small>Paris, France</small></span></p>
+          <p><span class="date">28 Jul – 1 Aug 2025</span><span>Interactions between Convex Geometry and Spectral Analysis <small>Montréal, Canada</small></span></p>
+          <p><span class="date">28 Jul – 3 Aug 2024</span><span>Geometric Analysis and PDEs <small>Będlewo, Poland</small></span></p>
+        </div></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-wrap"><div><p class="eyebrow">Contact</p><a class="footer-email" href="mailto:f.salerno@ssmeridionale.it">f.salerno@ssmeridionale.it</a></div><a class="back" href="#top">Back to top</a></div></footer>
+</body>
+</html>
