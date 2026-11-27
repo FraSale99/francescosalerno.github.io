@@ -247,3 +247,6 @@ footer .eyebrow { color: #e1c0b3; }
   .paper[hidden] { display: grid !important; }
   .record, .paper, .event, .experiment { break-inside: avoid; }
 }
+
+.dedicated h1 { margin: 0; font-size: clamp(2.35rem, 5vw, 4rem); line-height: 1.08; }
+#teaching { margin-top: clamp(36px, 5vw, 68px); }

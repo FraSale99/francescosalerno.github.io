@@ -34,6 +34,7 @@ const sectionLinks = Array.from(nav.querySelectorAll('a[href^="#"]')).map(link =
 let pendingScroll = false;
 function updateScroll() {
   pendingScroll = false;
+  if (!hero) return;
   const heroBottom = hero.getBoundingClientRect().bottom;
   const headerLimit = document.querySelector('.nav-wrap').offsetTop + menu.offsetHeight;
   header.classList.toggle('scrolled', heroBottom < Math.max(90, headerLimit));
@@ -62,8 +63,8 @@ scheduleScroll();
 
 const filters = document.querySelector('.filters');
 const papers = [...document.querySelectorAll('.paper')];
-filters.hidden = false;
-filters.addEventListener('click', event => {
+if (filters) filters.hidden = false;
+filters?.addEventListener('click', event => {
   const chosen = event.target.closest('button[data-filter]');
   if (!chosen) return;
   const kind = chosen.dataset.filter;
