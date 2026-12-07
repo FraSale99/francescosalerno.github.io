@@ -81,7 +81,7 @@ h1 em { color: var(--wine); font-weight: 400; }
   grid-area: portrait;
   justify-self: center;
   align-self: center;
-  width: min(100%, 320px);
+  width: min(80%, 256px);
   height: auto;
   transform: translateY(var(--portrait-drift, 0px));
 }
@@ -194,7 +194,7 @@ footer .eyebrow { color: #e1c0b3; }
     padding: 29px 0;
   }
   .hero h1 { align-self: center; }
-  .hero .portrait { justify-self: end; width: min(100%, 170px); }
+  .hero .portrait { justify-self: end; width: min(80%, 136px); }
   .hero-school { column-gap: 6px; row-gap: 0; flex-wrap: wrap; }
   .eyebrow { font-size: .725rem; }
   .ruled { gap: 9px; }
@@ -250,3 +250,9 @@ footer .eyebrow { color: #e1c0b3; }
 
 .dedicated h1 { margin: 0; font-size: clamp(2.35rem, 5vw, 4rem); line-height: 1.08; }
 #teaching { margin-top: clamp(36px, 5vw, 68px); }
+
+@media (max-width: 720px) {
+  .profiles {
+    row-gap: 2px;
+  }
+}
